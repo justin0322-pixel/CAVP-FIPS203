@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-06-12",
+  "oracle": "py-acvp-pqc @ 1c85995",
+  "liboqs": "unknown",
+  "files": {
+    "mlkem_keygen.json": "sha256:ecd2798ae732305f6886c51d0fa333647a5d251b4af7ca1226b03731aad68e25",
+    "mlkem_encdec.json": "sha256:0a34abc695294bf23f8183a133aa9340621b7b980bbd76c375d2a90c90883a2a"
+  }
+}

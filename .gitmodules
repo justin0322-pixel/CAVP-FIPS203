@@ -1,0 +1,3 @@
+[submodule "vendor/py-acvp-pqc"]
+	path = vendor/py-acvp-pqc
+	url = https://github.com/mjosaarinen/py-acvp-pqc.git

@@ -13,3 +13,5 @@ Phase 0（地基建置中）。
 - 開發守則與紅線：見 `CLAUDE.md`
 - 治理 hooks 與安裝說明：見 `.claude/hooks/README.md`
 - 技術棧：Python · FastAPI · RQ · oracle=`py-acvp-pqc` · 交叉驗證=`liboqs` · 沙箱=`nsjail + seccomp`
+
+setup verified
