@@ -1,9 +1,19 @@
 {
   "created_at": "2026-06-12",
-  "oracle": "py-acvp-pqc @ 1c85995",
+  "acvp_server": {
+    "repo": "https://github.com/usnistgov/ACVP-Server",
+    "commit": "15c0f3deeefbfa8cb6cd32a99e1ca3b738c66bf0",
+    "source_files": {
+      "gen-val/json-files/ML-KEM-keyGen-FIPS203/prompt.json": "sha256:3f9ce34f6c836c77958bad2729e837c3b213f44ac36c3065976e7acca6389523",
+      "gen-val/json-files/ML-KEM-keyGen-FIPS203/expectedResults.json": "sha256:a253d0ad91c95ebea5b409673defef0aa49d65d4ed72286399e2e798ddf073a4",
+      "gen-val/json-files/ML-KEM-encapDecap-FIPS203/prompt.json": "sha256:91d405f78eb450d42e59e40948148212566e7b31b3ff953366c01c084152a0e3",
+      "gen-val/json-files/ML-KEM-encapDecap-FIPS203/expectedResults.json": "sha256:5f1544d9604ca27c0388d114344fa14ee4d8f8e902a1c13832aa8ff5db3c535d"
+    }
+  },
+  "oracle": "py-acvp-pqc @ 1c85995  (validation only \u2014 not the vector source)",
   "liboqs": "unknown",
   "files": {
-    "mlkem_keygen.json": "sha256:ecd2798ae732305f6886c51d0fa333647a5d251b4af7ca1226b03731aad68e25",
-    "mlkem_encdec.json": "sha256:0a34abc695294bf23f8183a133aa9340621b7b980bbd76c375d2a90c90883a2a"
+    "mlkem_keygen.json": "sha256:3622403ba3406e0911c8bf9c0b5cd9ca810778938a8f67c38e943457d4cb6b67",
+    "mlkem_encdec.json": "sha256:2e03511b7dded973fdb31d58dc016b2ab69d90beeec7418f2674901cf1703181"
   }
 }
