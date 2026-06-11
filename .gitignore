@@ -1,0 +1,57 @@
+# ===== Secrets / credentials (NEVER commit) =====
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets/
+credentials.json
+*token*
+*.secret
+
+# ===== SUT (受測產品) submissions — 第三方、不可信、勿入 repo =====
+sut_uploads/
+submissions/
+*.sut
+# 廠商提交的二進位 / API 端點設定，依你的實際目錄調整
+
+# ===== 每次執行的產物（報告、暫存）=====
+reports/out/
+runs/
+*.report.json
+scratch/
+tmp/
+*.log
+
+# ===== 向量：釘版向量請保留版控；只忽略生成中的暫存 =====
+vectors/generated/
+vectors/tmp/
+# 注意：vectors/pinned/ 應「保留」進版控（釘版的意義所在），故不在此列
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== 沙箱執行暫存（設定本身要進版控；執行產物不要）=====
+sandbox/run/
+*.core
+
+# ===== 編輯器 / OS =====
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ===== 保留治理配置（明確不要忽略）=====
+# .claude/ 與 CLAUDE.md 要 commit；此處不加任何忽略它們的規則

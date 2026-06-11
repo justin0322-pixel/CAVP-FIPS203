@@ -1,0 +1,20 @@
+[project]
+name = "cavp-fips203"
+version = "0.0.1"
+description = "類CAVP PQC 驗證 Server — 測試編排/檢測平台（ML-KEM/ML-DSA/SLH-DSA）"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
